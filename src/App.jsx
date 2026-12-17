@@ -36,6 +36,7 @@ class App extends React.Component {
                         //return <Movie />
                         return (
                             <Movie
+                                key={movie.id}
                                 id={movie.id}
                                 year={movie.release_date.slice(0, 4)}
                                 title={movie.title}
