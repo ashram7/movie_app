@@ -1,8 +1,10 @@
+import './Movie.css'
+
 /**
- * @param {{ id: number, year: string, title: string, summary: string, poster: string }} props
+ * @param {{ year: string, title: string, summary: string, poster: string }} props
  */
 
-function Movie({ id, title, year, summary, poster }) {
+function Movie({ title, year, summary, poster }) {
     return (
         <div class="movie">
             <img src={poster} alt={title} title={title} />
