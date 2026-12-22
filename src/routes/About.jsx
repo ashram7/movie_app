@@ -1,10 +1,7 @@
-import { useLocation } from 'react-router'
 import './About.css'
 
 function About() {
-    const location = useLocation()
-    console.log(location)
-
+    
     return (
         <div className="about__container">
             <span>
