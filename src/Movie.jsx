@@ -1,7 +1,7 @@
 import './Movie.css'
 
 /**
- * @param {{ year: string, title: string, summary: string, poster: string }} props
+ * @param {{ year: string, title: string, summary: string, poster: string, genres: string[] }} props
  */
 
 function Movie({ title, year, summary, poster }) {
